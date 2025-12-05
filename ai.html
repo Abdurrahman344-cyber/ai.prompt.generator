@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Image Prompt Generator</title>
+  <link rel="stylesheet" href="ai.css">
+</head>
+<body>
+  <div class="container">
+    <h1>AI Image Prompt Generator</h1>
+    <input type="text" id="topic" placeholder="Enter topic">
+    <select id="mode">
+      <option value="all">All Models</option>
+      <option value="mj">Midjourney</option>
+      <option value="sdxl">Stable Diffusion</option>
+      <option value="dalle">DALL·E</option>
+    </select>
+    <button id="genButton">Generate Prompt</button>
+    <button id="downloadBtn">Download All Prompts</button>
+    <button id="toggleDark">Toggle Dark Mode</button>
+    <pre id="output"></pre>
+  </div>
+
+  <script src="ai.js"></script>
+</body>
+</html>
